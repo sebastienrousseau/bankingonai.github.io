@@ -55,21 +55,21 @@ for target in ["public", "docs"]:
                 html = f.read()
 
             # Clean links
-            html = html.replace('href="/about.html"', 'href="/about/index.html"')
-            html = html.replace('href="/contact.html"', 'href="/contact/index.html"')
-            html = html.replace('href="/platform.html"', 'href="/platform/index.html"')
+            html = html.replace('href="/about.html"', 'href=\"/about/index.html\"')
+            html = html.replace('href="/contact.html"', 'href=\"/contact/index.html\"')
+            html = html.replace('href="/platform.html"', 'href=\"/platform/index.html\"')
             html = html.replace(
-                'href="/solutions.html"', 'href="/solutions/index.html"'
+                'href="/solutions.html"', 'href=\"/solutions/index.html\"'
             )
-            html = html.replace('href="/pricing.html"', 'href="/pricing/index.html"')
-            html = html.replace('href="/faqs.html"', 'href="/faqs/index.html"')
+            html = html.replace('href="/pricing.html"', 'href=\"/pricing/index.html\"')
+            html = html.replace('href="/faqs.html"', 'href=\"/faqs/index.html\"')
             html = html.replace(
-                'href="/accessibility.html"', 'href="/accessibility/index.html"'
+                'href="/accessibility.html"', 'href=\"/accessibility/index.html\"'
             )
-            html = html.replace('href="/privacy.html"', 'href="/privacy/index.html"')
-            html = html.replace('href="/terms.html"', 'href="/terms/index.html"')
+            html = html.replace('href="/privacy.html"', 'href=\"/privacy/index.html\"')
+            html = html.replace('href="/terms.html"', 'href=\"/terms/index.html\"')
             html = html.replace(
-                'href="/made-with-ssg.html"', 'href="/made-with-ssg/index.html"'
+                'href="/made-with-ssg.html"', 'href=\"/made-with-ssg/index.html\"'
             )
 
             html = html.replace(
@@ -122,7 +122,7 @@ for target in ["public", "docs"]:
 
 # 3. Sync static assets (favicon, images, islands, css)
 for target in ["public", "docs"]:
-    for asset in ["favicon.ico", "images", "islands", "styles.css"]:
+    for asset in ["favicon.ico", "images", "islands", "styles.css", "_redirects"]:
         src_path = os.path.join(repo_dir, asset)
         dst_path = os.path.join(repo_dir, target, asset)
         if os.path.isfile(src_path):
@@ -139,15 +139,7 @@ with open(os.path.join(repo_dir, "CNAME"), "w", encoding="utf-8") as f:
     f.write(cname_domain + "\n")
 
 
-# 5. Publish the branded 404 page where GitHub Pages looks for it.
-# ssg writes it to /404/index.html; Pages only serves /404.html for
-# unknown paths, so without this copy visitors get the generic Pages 404.
-for target in ["public", "docs"]:
-    page_404 = os.path.join(repo_dir, target, "404", "index.html")
-    if os.path.isfile(page_404):
-        shutil.copyfile(page_404, os.path.join(repo_dir, target, "404.html"))
-
-# 6. Write sitemap.xml from the built pages.
+# 5. Write sitemap.xml from the built pages.
 # ssg (<= 0.0.72) emits an empty <urlset>; until that is fixed upstream,
 # list every indexable page from its canonical URL.
 
