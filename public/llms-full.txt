@@ -1,5 +1,0 @@
-# Banking on AI
-
-> In-depth insights, regulatory architectures, and technical publications on AI deployment in modern banking.
-
-Language: en-GB

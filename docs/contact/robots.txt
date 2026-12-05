@@ -1,2 +1,2 @@
 User-agent: *
-Sitemap: https://bankingonai.co/contact/index.html/sitemap.xml
+Sitemap: https://bankingonai.co/contact/sitemap.xml

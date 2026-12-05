@@ -81,3 +81,7 @@ typings/
 yarn-debug.log*
 yarn-error.log*
 yarn.lock
+
+# Build output: make build copies public/ into docs/, which is committed.
+public/
+.wrangler/

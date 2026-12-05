@@ -1,0 +1,5 @@
+# Cloudflare Workers static-assets redirects (copied into docs/ by
+# scripts/post-build.py). Pages removed from the site keep a 301 to the
+# closest live page so indexed links do not turn into 404s.
+/features /platform/ 301
+/features/ /platform/ 301

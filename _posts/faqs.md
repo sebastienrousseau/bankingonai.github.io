@@ -9,7 +9,7 @@ author: "The Banking On AI Team"
 date: "2026-09-01"
 language: "en-GB"
 layout: "page"
-permalink: "https://bankingonai.co/faqs/index.html"
+permalink: "https://bankingonai.co/faqs/"
 banner: "https://cloudcdn.pro/bankingonai/v1/github/github-bankingonai.svg"
 banner_alt: "Banking On AI — Artificial Intelligence in Modern Banking & Finance"
 ---
@@ -101,7 +101,7 @@ banner_alt: "Banking On AI — Artificial Intelligence in Modern Banking & Finan
 <span class="apple-faq-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
 </summary>
 <div class="apple-faq-body">
-<p>Contact our advisory team through the <a href="/contact/index.html">Contact Page</a>. We will arrange a discovery session to evaluate your data architecture, identify priority use cases, and deliver a production-ready pilot within 4 to 6 weeks.</p>
+<p>Contact our advisory team through the <a href="/contact/">Contact Page</a>. We will arrange a discovery session to evaluate your data architecture, identify priority use cases, and deliver a production-ready pilot within 4 to 6 weeks.</p>
 </div>
 </details>
 

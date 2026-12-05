@@ -9,7 +9,7 @@ author: "The Banking On AI Team"
 date: "2026-09-01"
 language: "en-GB"
 layout: "page"
-permalink: "https://bankingonai.co/made-with-ssg/index.html"
+permalink: "https://bankingonai.co/made-with-ssg/"
 banner: "https://cloudcdn.pro/bankingonai/v1/github/github-bankingonai.svg"
 banner_alt: "Banking On AI — Artificial Intelligence in Modern Banking & Finance"
 ---
