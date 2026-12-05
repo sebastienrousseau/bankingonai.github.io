@@ -55,21 +55,21 @@ for target in ["public", "docs"]:
                 html = f.read()
 
             # Clean links
-            html = html.replace('href="/about.html"', 'href=\"/about/index.html\"')
-            html = html.replace('href="/contact.html"', 'href=\"/contact/index.html\"')
-            html = html.replace('href="/platform.html"', 'href=\"/platform/index.html\"')
+            html = html.replace('href="/about.html"', 'href="/about/"')
+            html = html.replace('href="/contact.html"', 'href="/contact/"')
+            html = html.replace('href="/platform.html"', 'href="/platform/"')
             html = html.replace(
-                'href="/solutions.html"', 'href=\"/solutions/index.html\"'
+                'href="/solutions.html"', 'href="/solutions/"'
             )
-            html = html.replace('href="/pricing.html"', 'href=\"/pricing/index.html\"')
-            html = html.replace('href="/faqs.html"', 'href=\"/faqs/index.html\"')
+            html = html.replace('href="/pricing.html"', 'href="/pricing/"')
+            html = html.replace('href="/faqs.html"', 'href="/faqs/"')
             html = html.replace(
-                'href="/accessibility.html"', 'href=\"/accessibility/index.html\"'
+                'href="/accessibility.html"', 'href="/accessibility/"'
             )
-            html = html.replace('href="/privacy.html"', 'href=\"/privacy/index.html\"')
-            html = html.replace('href="/terms.html"', 'href=\"/terms/index.html\"')
+            html = html.replace('href="/privacy.html"', 'href="/privacy/"')
+            html = html.replace('href="/terms.html"', 'href="/terms/"')
             html = html.replace(
-                'href="/made-with-ssg.html"', 'href=\"/made-with-ssg/index.html\"'
+                'href="/made-with-ssg.html"', 'href="/made-with-ssg/"'
             )
 
             html = html.replace(
